@@ -24,7 +24,7 @@
 | **[Research-assistant-agent](https://github.com/Tolulopeelijah/Research-assistant-agent)** | Agentic system that downloads, reads, and summarizes research papers. | 🔄 Core loop working. Active iteration. |
 | **[100-days-of-cuda-kernels](https://github.com/Tolulopeelijah/100-days-of-cuda-kernels)** | Learning CUDA by writing kernels. Building toward optimized Transformer components. | 🏗️ In progress. [4] kernels so far. |
 
-*Currently finishing: BERT from scratch, multimodal agent backend.*
+*Currently finishing: github commits evaluator, multimodal agent backend.*
 ---
 
 ## 🧠 Tech Stack
@@ -37,7 +37,7 @@
 
 ## 📫 Connect
 
-[Twitter](https://twitter.com/Tolulopee90) · [LinkedIn](https://www.linkedin.com/in/tolulope-elijah-99b6a5207/) · [Kaggle](https://kaggle.com/tolulopeelijah) · [Portfolio](https://tolulopeelijah.github.io/Portfolio/) · `tolulopee90@gmail.com`
+[Twitter](https://twitter.com/Tolulopee90) · [LinkedIn](https://www.linkedin.com/in/tolulope-elijah-99b6a5207/) · [Kaggle](https://kaggle.com/tolulopeelijah) · [Portfolio](https://tolulopeelijah.github.io/) · `tolulopee90@gmail.com`
 
 ---
 
