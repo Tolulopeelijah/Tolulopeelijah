@@ -1,48 +1,58 @@
 # Tolulope Elijah Fowotade
 
-**Machine Learning Engineer** | Building efficient, scalable AI systems
+**AI Engineer** | Inference optimization, AI infrastructure, systems programming
 
-> 🔄 **Now (April 2026):** Implementing papers → production. Currently implementing the memgpt paper
----
+First class Computer Science graduate (FUTA, 2026). I make transformer inference faster and cheaper, and I build the agent systems that run on top of it. Open to internships, entry-level and mid-level roles in ML systems and AI infrastructure.
 
-## 📌 Active Focus
-
-| Area | What I'm actually doing |
-|------|------------------------|
-| **Agentic Systems** | Building reasoning loops + tool use |
-| **Performance Engineering** | Making inference faster (CUDA, quantization, FlashAttention) |
-| **Transformer internals** | From paper → PyTorch → optimized kernel |
-
-*Also exploring: RAG, SSL, multi-modal*
-
----
-## 🔨 What I've Built
-
-| Repo | What it does | Status |
-|------|--------------|--------|
-| **[search_in_terminal](https://github.com/Tolulopeelijah/search_in_terminal)** | CLI tool for AI answers in your terminal. Free API. | ✅ Working. Shiped April 2026. |
-| **[Research-assistant-agent](https://github.com/Tolulopeelijah/Research-assistant-agent)** | Agentic system that downloads, reads, and summarizes research papers. | 🔄 Core loop working. Active iteration. |
-| **[100-days-of-cuda-kernels](https://github.com/Tolulopeelijah/100-days-of-cuda-kernels)** | Learning CUDA by writing kernels. Building toward optimized Transformer components. | 🏗️ In progress. [4] kernels so far. |
-
-*Currently finishing: github commits evaluator, multimodal agent backend.*
----
-
-## 🧠 Tech Stack
-
-**Primary:** Python, PyTorch, HuggingFace, Git  
-**Systems:** C (optimization), SQL  
-**Exploring:** CUDA, Triton, vLLM
+> **Now (Nov 2026):** Profiling and optimizing transformer inference on consumer hardware, writing CUDA kernels, and exploring inference engines like vLLM.
 
 ---
 
-## 📫 Connect
+## Featured work
 
-[Twitter](https://twitter.com/Tolulopee90) · [LinkedIn](https://www.linkedin.com/in/tolulope-elijah-99b6a5207/) · [Kaggle](https://kaggle.com/tolulopeelijah) · [Portfolio](https://tolulopeelijah.github.io/) · `tolulopee90@gmail.com`
+| Project | What it does | Status |
+|---------|--------------|--------|
+| **[Ricerca](https://github.com/Tolulopeelijah/REPO_NAME)** | My final year project. A profiling and multi-objective optimization framework for transformer inference on consumer hardware. | [STATUS, e.g. Public. Results in README.] |
+| **[100-days-of-cuda-kernels](https://github.com/Tolulopeelijah/100-days-of-cuda-kernels)** | Learning CUDA by writing kernels, working toward optimized transformer components. | In progress. [N] kernels so far. |
+
+## Other projects
+
+| Project | What it does | Status |
+|---------|--------------|--------|
+| **[Research-assistant-agent](https://github.com/Tolulopeelijah/Research-assistant-agent)** | Agent that finds, downloads, reads, and summarizes research papers. | Core loop works. Still iterating. |
+| **[search_in_terminal](https://github.com/Tolulopeelijah/search_in_terminal)** | CLI tool that brings AI answers into your terminal. Free API. | Working. Shipped April 2026. |
+| **[studybuddy-rag](https://github.com/Tolulopeelijah/studybuddy-rag)** | RAG study assistant. | [STATUS] |
 
 ---
 
+## What I work on
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Tolulopeelijah&theme=gotham)
+| Area | What I do |
+|------|-----------|
+| **Inference performance** | Profile first, then optimize: quantization, FlashAttention, custom kernels in CUDA and Triton |
+| **Transformer internals** | Take a paper, implement it in PyTorch, then push the hot paths down to optimized kernels |
+| **Agentic systems** | Build reasoning loops and tool use, including MCP servers |
 
+Also exploring: RAG, self-supervised learning, multimodal models.
 
-![Profile views](https://komarev.com/ghpvc/?username=Tolulopeelijah&label=Profile%20views&color=0e75b6&style=flat)
+---
+
+## Building
+
+- Co-founder and CTO of **Tellect**, where I lead the Tech subsidiary
+- Co-lead of **The Programming Club FUTA**
+
+---
+
+## Tech stack
+
+**Languages:** Python, C, SQL, Bash
+**ML:** PyTorch, Hugging Face, scikit-learn
+**GPU and inference:** CUDA, Triton, vLLM (learning)
+**Tools:** Git, Docker, FastAPI
+
+---
+
+## Connect
+
+[Portfolio](https://tolulopeelijah.github.io/) · [LinkedIn](https://www.linkedin.com/in/tolulope-elijah-99b6a5207/) · [Twitter](https://twitter.com/Tolulopee90) · [Kaggle](https://kaggle.com/tolulopeelijah) · `tolulopee90@gmail.com`
