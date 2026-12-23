@@ -12,8 +12,8 @@ First class Computer Science graduate (FUTA, 2026). I make transformer inference
 
 | Project | What it does | Status |
 |---------|--------------|--------|
-| **[Ricerca](https://github.com/Tolulopeelijah/REPO_NAME)** | My final year project. A profiling and multi-objective optimization framework for transformer inference on consumer hardware. | [STATUS, e.g. Public. Results in README.] |
-| **[100-days-of-cuda-kernels](https://github.com/Tolulopeelijah/100-days-of-cuda-kernels)** | Learning CUDA by writing kernels, working toward optimized transformer components. | In progress. [N] kernels so far. |
+| **[Ricerca](https://github.com/Tolulopeelijah/REPO_NAME)** | My final year project. A profiling and multi-objective optimization framework for transformer inference on consumer hardware. | in progress
+| **[100-days-of-cuda-kernels](https://github.com/Tolulopeelijah/100-days-of-cuda-kernels)** | Learning CUDA by writing kernels, working toward optimized transformer components. | In progress. 4 kernels so far. |
 
 ## Other projects
 
@@ -21,7 +21,7 @@ First class Computer Science graduate (FUTA, 2026). I make transformer inference
 |---------|--------------|--------|
 | **[Research-assistant-agent](https://github.com/Tolulopeelijah/Research-assistant-agent)** | Agent that finds, downloads, reads, and summarizes research papers. | Core loop works. Still iterating. |
 | **[search_in_terminal](https://github.com/Tolulopeelijah/search_in_terminal)** | CLI tool that brings AI answers into your terminal. Free API. | Working. Shipped April 2026. |
-| **[studybuddy-rag](https://github.com/Tolulopeelijah/studybuddy-rag)** | RAG study assistant. | [STATUS] |
+| **[studybuddy-rag](https://github.com/Tolulopeelijah/studybuddy-rag)** | RAG study assistant. | Refining |
 
 ---
 
